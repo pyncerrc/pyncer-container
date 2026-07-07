@@ -9,7 +9,6 @@ use Throwable;
 
 use function array_key_exists;
 use function call_user_func;
-use function is_callable;
 
 class Container implements ContainerInterface
 {
