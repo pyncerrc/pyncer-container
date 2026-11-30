@@ -1,5 +1,15 @@
 # Change Log
 
+## 1.1.0 - 2026-11-30
+
+### Added
+
+- Added ContainerContainer class.
+
+### Fixed
+
+- Removed redundant Exception interface implementations.
+
 ## 1.0.2 - 2024-03-22
 
 ### Added
